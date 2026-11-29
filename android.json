@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "a6076f4a7c9bfe8f14b1ecad6595058dd96d967f",
+        "sha": "90522ccac2006b378de12ffd137903a87b38a829",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "ec434476a3787b9c33162470560f2351f5f14d49",
+        "sha": "64c6dd7c0534032a91dbaff596735fda399ba557",
         "version": "4.3.0-rc03",
         "pre_release": "true"
     },
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "8b1dbb2690f5135c288dbf999fbfc11d4b7b8cf7",
+        "sha": "29706eb332aa28d168954afde1ee75b399ee1532",
         "version": "0.9.114",
         "pre_release": "false"
     },
