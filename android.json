@@ -8,12 +8,12 @@
     "Aegis-Icons": {
         "repo": "michaelschattgen/aegis-simple-icons-outlined",
         "sha": "disable",
-        "version": "v149",
+        "version": "v150",
         "pre_release": "false"
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "da675ddc5f5a0ac43138ad0439c8015590c32561",
+        "sha": "5bc9006ba4aea2b4ebc9e25899755bc51153fdc0",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -269,7 +269,7 @@
     },
     "VPNHotspot": {
         "repo": "Mygod/VPNHotspot",
-        "sha": "db876ce8efb6fd8fcb7349f2604e713a818812e7",
+        "sha": "d52eb2c59b93282ad8538feec99a7adec1ac6efb",
         "version": "v3.0.8",
         "pre_release": "false"
     },
