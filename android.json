@@ -184,7 +184,7 @@
     },
     "PackageInstaller": {
         "repo": "vvb2060/PackageInstaller",
-        "sha": "e115e8fcfaee3b0ff7432acfe092bc3f4d355295",
+        "sha": "cd52787fb542b6e3ae1c0cc9aceb73a6aa83582a",
         "version": "2.1",
         "pre_release": "false"
     },
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "7db05ce25f09812a94c3d70f0981093c059e717a",
+        "sha": "8b1dbb2690f5135c288dbf999fbfc11d4b7b8cf7",
         "version": "0.9.114",
         "pre_release": "false"
     },
@@ -269,7 +269,7 @@
     },
     "VPNHotspot": {
         "repo": "Mygod/VPNHotspot",
-        "sha": "75e7d169de9517b3f82962549773f8242401ba76",
+        "sha": "db876ce8efb6fd8fcb7349f2604e713a818812e7",
         "version": "v3.0.8",
         "pre_release": "false"
     },
