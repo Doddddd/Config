@@ -26,7 +26,7 @@
     },
     "Auxio": {
         "repo": "OxygenCobalt/Auxio",
-        "sha": "9e18f5fe660a76e0df91194a2b1bf7bba1952aee",
+        "sha": "e996e61b952cc324accc5a83cd02b67f82291538",
         "version": "v4.1.5",
         "pre_release": "false"
     },
@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "90522ccac2006b378de12ffd137903a87b38a829",
+        "sha": "2a74d95fac61b4970e18dae5c998b469d434e9f2",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "f8e30a86086020aaee1e89a9d015373b1a4ff026",
+        "sha": "0cbc0f1713dd64ef542cc9f2f7dbd6c7cca86c2f",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -232,7 +232,7 @@
     },
     "Telegram": {
         "repo": "TelegramMessenger/Telegram-Android",
-        "sha": "21f7d109da6ab3506c9e9577f98c6a38771ab335",
+        "sha": "5fc363df8fdccbe9bf636a4be1a958c2832f3cd5",
         "version": "release-11.4.2-5469",
         "pre_release": "false"
     },
@@ -269,7 +269,7 @@
     },
     "VPNHotspot": {
         "repo": "Mygod/VPNHotspot",
-        "sha": "d52eb2c59b93282ad8538feec99a7adec1ac6efb",
+        "sha": "f94e4b87d5ce4aa844d6306bbce6528150ba3889",
         "version": "v3.0.8",
         "pre_release": "false"
     },
