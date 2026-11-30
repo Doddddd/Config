@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "b318656a8f1b7b8e7b3640054b03fa9ab4461a42",
+        "sha": "6e2a78db1368620e0e8baddd5c954b4b784d6ac8",
         "version": "v3.3.1",
         "pre_release": "false"
     },
