@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "c1bc41a63443c4a49f29eee0f93e244ed54ab695",
+        "sha": "264be9f20456d6cc9b09b67e231333606b7d8195",
         "version": "v3.0.6992",
         "pre_release": "true"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "1bbaa85dde51775c9700b21081c3acb5727a8adb",
+        "sha": "ffa5ca0b193a2ffd63d61a545c4e674f9fb158c4",
         "version": "4.3.0-rc03",
         "pre_release": "true"
     },
@@ -251,8 +251,8 @@
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
         "sha": "f95244aa233ce35508ede95470bbded200f00a85",
-        "version": "THUNDERBIRD_27_0b1",
-        "pre_release": "true"
+        "version": "THUNDERBIRD_26_0",
+        "pre_release": "false"
     },
     "TiebaLite": {
         "repo": "0ranko0P/TiebaLite",
