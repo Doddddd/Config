@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "ffa5ca0b193a2ffd63d61a545c4e674f9fb158c4",
+        "sha": "a5660625019ebc60a5d8a4bfd46f5e9f2076f0d2",
         "version": "4.3.0-rc03",
         "pre_release": "true"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "3866a85205811c76960fca5dfce31d67047d17f4",
+        "sha": "315743122887b66198580a751d7422639629f29f",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "f95244aa233ce35508ede95470bbded200f00a85",
+        "sha": "9b1f5c4798d5d56e5f4f70181e2507c4ea7ed99c",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
