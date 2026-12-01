@@ -44,8 +44,8 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "264be9f20456d6cc9b09b67e231333606b7d8195",
-        "version": "v3.0.6992",
+        "sha": "eeb9517ba6f98552153e61911c27be7e8d098edb",
+        "version": "v3.0.6996",
         "pre_release": "true"
     },
     "Box": {
@@ -202,7 +202,7 @@
     },
     "QAuxiliary": {
         "repo": "cinit/QAuxiliary",
-        "sha": "094a22a70c4e518c27e10354de4b7f0dc873ba17",
+        "sha": "e47b2fd6e0a74ba9787de55f9a272ce5e9c7b41f",
         "version": "v1.6.1",
         "pre_release": "false"
     },
