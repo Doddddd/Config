@@ -26,7 +26,7 @@
     },
     "Auxio": {
         "repo": "OxygenCobalt/Auxio",
-        "sha": "e996e61b952cc324accc5a83cd02b67f82291538",
+        "sha": "a4ce8f4d925cac92655e4bf18f0c6ac5fedc4c59",
         "version": "v4.1.5",
         "pre_release": "false"
     },
@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "14fd8a4779986a034fc2a218a969dcddea3d4f25",
+        "sha": "617a189d5de344a24d6470d32a43d46737d45713",
         "version": "v2.0.6447",
         "pre_release": "false"
     },
@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "2a74d95fac61b4970e18dae5c998b469d434e9f2",
+        "sha": "f6b9b91caf676e137c6cc2279a828551b7a8fcab",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "64c6dd7c0534032a91dbaff596735fda399ba557",
+        "sha": "1bbaa85dde51775c9700b21081c3acb5727a8adb",
         "version": "4.3.0-rc03",
         "pre_release": "true"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "32c9e5bd5e6934811a2b0556676bf70e6433f282",
+        "sha": "3866a85205811c76960fca5dfce31d67047d17f4",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "29706eb332aa28d168954afde1ee75b399ee1532",
+        "sha": "c97ab6c24a5401a1d50c47eb845b8e736b2c1c5d",
         "version": "0.9.114",
         "pre_release": "false"
     },
@@ -226,7 +226,7 @@
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "b12728a809e132ce1ad0ba93ae2bed131907663a",
+        "sha": "d4e4acc26b70b2ff11c17d58b9f64ea94ca97bff",
         "version": "1.104.7-tfb3b9b296-g226f029a3",
         "pre_release": "false"
     },
@@ -250,8 +250,8 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "71efdf0f33dc579823386cae0cb991b8d9dca92b",
-        "version": "THUNDERBIRD_26_0b4",
+        "sha": "f95244aa233ce35508ede95470bbded200f00a85",
+        "version": "THUNDERBIRD_27_0b1",
         "pre_release": "true"
     },
     "TiebaLite": {
