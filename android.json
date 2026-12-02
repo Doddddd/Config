@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "0af26184d08398c527943a2be3a6433c4d96a81c",
+        "sha": "27ab54b01bf1a07d6e36201b450b5d26afb5cf59",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
