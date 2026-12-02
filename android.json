@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "eeb9517ba6f98552153e61911c27be7e8d098edb",
+        "sha": "5dd8f4cfed611e761fb107804a4f9c1c654deffe",
         "version": "v3.0.6996",
         "pre_release": "true"
     },
@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "f6b9b91caf676e137c6cc2279a828551b7a8fcab",
+        "sha": "b494bf4bc6bd59cc458770912d9e5d41cdeed763",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -99,8 +99,8 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "a5660625019ebc60a5d8a4bfd46f5e9f2076f0d2",
-        "version": "4.3.0-rc03",
+        "sha": "70b4980502779c1059088b751b6eb7a0e79f0c01",
+        "version": "4.3.0-rc04",
         "pre_release": "true"
     },
     "InstaEclipse": {
@@ -159,13 +159,13 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "315743122887b66198580a751d7422639629f29f",
+        "sha": "dbc9af0098bba6f0437e558ffac589f652867bf0",
         "version": "v0.21.3",
         "pre_release": "false"
     },
     "Monogram": {
         "repo": "monogram-android/monogram",
-        "sha": "ec2ca6f2b364522df18ce05c2d606b00d572b76f",
+        "sha": "22ad3d5a57eb6193867e97c7531f60eedeef0147",
         "version": "0.5.0",
         "pre_release": "true"
     },
@@ -226,7 +226,7 @@
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "fefc322cbc26d728dfa0b909115267b2721c5889",
+        "sha": "896ea738d12b732767a3054ea31bddc2488e9636",
         "version": "1.104.7-tfb3b9b296-g226f029a3",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "9b1f5c4798d5d56e5f4f70181e2507c4ea7ed99c",
+        "sha": "81ac685ca000c5b30af70c048a195d273c8dcc7d",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
