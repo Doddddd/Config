@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "9cf1226c4e45efb0871c6c44c7ef2ac8fd077926",
+        "sha": "9161bfb7b59f53a6462fd22667c403e909244990",
         "version": "v3.0.6996",
         "pre_release": "true"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "19f35249370998a63a9762c739831da1a1da7091",
+        "sha": "95bd98f863c55f37b2cc44feec74c521909bfc8d",
         "version": "1.13.2",
         "pre_release": "false"
     },
