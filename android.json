@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "5dd8f4cfed611e761fb107804a4f9c1c654deffe",
+        "sha": "9cf1226c4e45efb0871c6c44c7ef2ac8fd077926",
         "version": "v3.0.6996",
         "pre_release": "true"
     },
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "6e2a78db1368620e0e8baddd5c954b4b784d6ac8",
+        "sha": "091ed0a7d08dfd6a233476a4d4f7ba99a4dcd0c7",
         "version": "v3.3.1",
         "pre_release": "false"
     },
