@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "9161bfb7b59f53a6462fd22667c403e909244990",
+        "sha": "7b068bcce3b0075f2db9320c69bf0ea51d4fa835",
         "version": "v3.0.6996",
         "pre_release": "true"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "70b4980502779c1059088b751b6eb7a0e79f0c01",
+        "sha": "19d8b4e7e6057e38699a53838313c230e0cd8062",
         "version": "4.3.0-rc04",
         "pre_release": "true"
     },
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "091ed0a7d08dfd6a233476a4d4f7ba99a4dcd0c7",
+        "sha": "2662265f6cae337e420a189d672e35ce9688e832",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "dbc9af0098bba6f0437e558ffac589f652867bf0",
+        "sha": "824efae44a98910e7000b860d79bba7617068da3",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "95bd98f863c55f37b2cc44feec74c521909bfc8d",
+        "sha": "dc7fe8dedb6af498ca61a31a8d174f20699a1bf6",
         "version": "1.13.2",
         "pre_release": "false"
     },
