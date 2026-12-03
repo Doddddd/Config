@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "2662265f6cae337e420a189d672e35ce9688e832",
+        "sha": "4fa3fc726a2f21a62c6a13601027ec32bdc2ff57",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -250,14 +250,14 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "27ab54b01bf1a07d6e36201b450b5d26afb5cf59",
+        "sha": "a58f69a1f89b09007544c14d13f48177c2455ecc",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
     "TiebaLite": {
         "repo": "0ranko0P/TiebaLite",
         "branch": "4.0-dev",
-        "sha": "b9abaca8ee385c414be2d30739a3f52d4b717c1c",
+        "sha": "a0b153302ca524a56380587eca92b5062cb8bd8a",
         "version": "v4.0.0-beta.6",
         "pre_release": "true"
     },
