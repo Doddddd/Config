@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "19d8b4e7e6057e38699a53838313c230e0cd8062",
+        "sha": "e2c0a29de38e3fd7364fe9670e5adbd220f438e5",
         "version": "4.3.0-rc04",
         "pre_release": "true"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "824efae44a98910e7000b860d79bba7617068da3",
+        "sha": "6770b880c8097c897ed051b7155287a0562bd3f0",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -220,14 +220,14 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "dc7fe8dedb6af498ca61a31a8d174f20699a1bf6",
+        "sha": "07abbcdf898f94085920836ea1a40d08bc112252",
         "version": "1.13.2",
         "pre_release": "false"
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "896ea738d12b732767a3054ea31bddc2488e9636",
-        "version": "1.104.7-tfb3b9b296-g226f029a3",
+        "sha": "50b3dca90f87ebce06a775e00ea4828a2e91e361",
+        "version": "1.106.3-tcd47bbd27-gec244c7a1",
         "pre_release": "false"
     },
     "Telegram": {
