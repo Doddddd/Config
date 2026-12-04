@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "2c626bb4aaf2c9d3622bfa64e47ad7a435644993",
+        "sha": "915ed856631967c4eca4a56d3a271ddaa982c054",
         "version": "4.3.0-rc04",
         "pre_release": "true"
     },
@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "dc7dc4f3ff52e3d0cf2f513895b27df05a3d8362",
+        "sha": "e0c4409f4594216713c67409fb35415778e243a1",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
