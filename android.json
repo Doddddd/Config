@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "7b068bcce3b0075f2db9320c69bf0ea51d4fa835",
+        "sha": "418c47841caccb513b3223d564394fda5e151aed",
         "version": "v3.0.6996",
         "pre_release": "true"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "e2c0a29de38e3fd7364fe9670e5adbd220f438e5",
+        "sha": "2c626bb4aaf2c9d3622bfa64e47ad7a435644993",
         "version": "4.3.0-rc04",
         "pre_release": "true"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "a58f69a1f89b09007544c14d13f48177c2455ecc",
+        "sha": "4751dacb88394fa9a08934a40a6e66032efe9283",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
