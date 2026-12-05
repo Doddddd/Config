@@ -220,13 +220,13 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "07abbcdf898f94085920836ea1a40d08bc112252",
+        "sha": "0ccbab04f37bc6328f6b5cecaf831629e35e09cb",
         "version": "1.13.2",
         "pre_release": "false"
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "50b3dca90f87ebce06a775e00ea4828a2e91e361",
+        "sha": "b110133640ceb2b250582c18be9e99bd54bb6b8d",
         "version": "1.106.3-tcd47bbd27-gec244c7a1",
         "pre_release": "false"
     },
