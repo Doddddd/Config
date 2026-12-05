@@ -99,8 +99,8 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "915ed856631967c4eca4a56d3a271ddaa982c054",
-        "version": "4.3.0-rc04",
+        "sha": "f1d6d41e0cc5fa9f5d1acc8d7cce85c47c3a8b2f",
+        "version": "4.3.0-rc05",
         "pre_release": "true"
     },
     "InstaEclipse": {
@@ -232,7 +232,7 @@
     },
     "Telegram": {
         "repo": "TelegramMessenger/Telegram-Android",
-        "sha": "ac44f6f261e74c46f0775e87860fd06669e61b09",
+        "sha": "7606ec2c479e52973bb7f6bee76ce30dfa925370",
         "version": "release-11.4.2-5469",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "f654842f5fe9626f04dcc551f3ef0c4c91902104",
+        "sha": "8d0708070eec40b36b0dcbf60b9b3cc66d773608",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
