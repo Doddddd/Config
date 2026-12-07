@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "661483bf6cfda5d9c9f3c09cf1cdccd8a7d45847",
+        "sha": "200ec95c0f7ef7316244fb7c1b61ea9a0ef99ed2",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "78ef116c9927e71303c3ff60fd8f5aadc92e750d",
+        "sha": "cc39d362a4e626171332204d34040c49ec92a069",
         "version": "0.9.114",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "3915decfe83d66047521c881296d72856334c0af",
+        "sha": "59b8a55ec7913665d71df5b7144533f46eae6007",
         "version": "1.13.2",
         "pre_release": "false"
     },
