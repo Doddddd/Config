@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "dce54a8d7ad9de74ce598f67259f9325c5fc85cd",
+        "sha": "59939f7480dc4cf16c8cc02aefdc2a5be1c7782e",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "59b8a55ec7913665d71df5b7144533f46eae6007",
+        "sha": "c3d0e59bec087d084c0170706c1878a771f3e962",
         "version": "1.13.2",
         "pre_release": "false"
     },
