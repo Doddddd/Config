@@ -8,7 +8,7 @@
     "Aegis-Icons": {
         "repo": "michaelschattgen/aegis-simple-icons-outlined",
         "sha": "disable",
-        "version": "v150",
+        "version": "v151",
         "pre_release": "false"
     },
     "Animeko": {
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "cc39d362a4e626171332204d34040c49ec92a069",
+        "sha": "f3a72439fa2b58e0f44dd2238f140ee12b8acac2",
         "version": "0.9.114",
         "pre_release": "false"
     },
