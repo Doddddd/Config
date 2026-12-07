@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "de71f67fd018ab68cbefa73426ad986e4fcf2d75",
+        "sha": "8153c3466c35f899f26f2b7f2551cb1255c08784",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "8d0708070eec40b36b0dcbf60b9b3cc66d773608",
+        "sha": "1b8ffe3babed5bf32ed1adb0b0f6fbdd57d8d96c",
         "version": "THUNDERBIRD_26_0",
         "pre_release": "false"
     },
