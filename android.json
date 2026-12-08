@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "59939f7480dc4cf16c8cc02aefdc2a5be1c7782e",
+        "sha": "d8d02c2c829474468369ae34ad2441607373608b",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "665b25bf7801cca57291e3be2ff9dcf7d3c6ceaf",
+        "sha": "6f2f2d6039fe6e22846b14939c0463c8c1890505",
         "version": "4.3.0-rc05",
         "pre_release": "true"
     },
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "edbc6d394e367cd1795bae04c70e60a642fe3f97",
+        "sha": "69d1d66289ed04f8d26898f7b5e9dd59587f92f3",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "db0da613d847e25daae7626e52fb1ecf1680f8b9",
+        "sha": "0ea2a8a7f971fa198f2cc0d36213de57dedb4430",
         "version": "v0.21.3",
         "pre_release": "false"
     },
