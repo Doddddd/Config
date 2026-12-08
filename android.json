@@ -232,7 +232,7 @@
     },
     "Telegram": {
         "repo": "TelegramMessenger/Telegram-Android",
-        "sha": "7606ec2c479e52973bb7f6bee76ce30dfa925370",
+        "sha": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
         "version": "release-11.4.2-5469",
         "pre_release": "false"
     },
