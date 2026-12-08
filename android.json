@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "e72b027cfc0cc829b8126b04a77bd6a19b11326d",
+        "sha": "665b25bf7801cca57291e3be2ff9dcf7d3c6ceaf",
         "version": "4.3.0-rc05",
         "pre_release": "true"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "3ba8b8d80ebf127db1b56ba46bf356d08c9f0b63",
+        "sha": "db0da613d847e25daae7626e52fb1ecf1680f8b9",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -220,14 +220,14 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "c3d0e59bec087d084c0170706c1878a771f3e962",
+        "sha": "b51717edc89bfc2ad3f3508373232d276e29b91e",
         "version": "1.13.2",
         "pre_release": "false"
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "b110133640ceb2b250582c18be9e99bd54bb6b8d",
-        "version": "1.106.3-tcd47bbd27-gec244c7a1",
+        "sha": "c1eedbd6fed9f9dd07a144b74c075fd5fb622c8a",
+        "version": "1.106.4-t88274021a-g546ee14c9",
         "pre_release": "false"
     },
     "Telegram": {
@@ -250,9 +250,9 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "1cf59e474c705fcebf4d479b55b6cbd75d897fc2",
-        "version": "THUNDERBIRD_26_0",
-        "pre_release": "false"
+        "sha": "152f695c76189fa80d24a3fb3900b4bb8f3097c8",
+        "version": "THUNDERBIRD_27_0b2",
+        "pre_release": "true"
     },
     "TiebaLite": {
         "repo": "0ranko0P/TiebaLite",
