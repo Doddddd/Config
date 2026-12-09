@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "d8d02c2c829474468369ae34ad2441607373608b",
+        "sha": "175c4d596e4e66e1f56fbdf0d4371d9fd98b886a",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -117,13 +117,13 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "fcd6978bf4aedf883bd36b5fce85eb3262073821",
+        "sha": "d83cdacdd203b3aaf4d0930ffa689b1ca53ceb3f",
         "version": "v3.3.1",
         "pre_release": "false"
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "8da0eee578a2ad9c14efd0de7d5319490733660a",
+        "sha": "76c90e8c441ab0c02e3f4fa7364d5fb740229464",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "90c4acceb15c637bd5f77481d7dd643f2418c255",
+        "sha": "9160b9a4fa67ed5ae6629c734612272c50222621",
         "version": "THUNDERBIRD_27_0b2",
         "pre_release": "true"
     },
