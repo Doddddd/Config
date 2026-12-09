@@ -62,8 +62,8 @@
     },
     "CorePatch": {
         "repo": "LSPosed/CorePatch",
-        "sha": "4db4801d37758736d9ec6249b675430b1a69d03e",
-        "version": "N-1.0",
+        "sha": "1c5d820185331bef5996b4c9b2c889856273e452",
+        "version": "N-1.1",
         "pre_release": "false"
     },
     "DataBackup": {
@@ -117,13 +117,13 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "fa692d2211d3f83930576849aefd2fd9ddf10ecb",
+        "sha": "fcd6978bf4aedf883bd36b5fce85eb3262073821",
         "version": "v3.3.1",
         "pre_release": "false"
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "92bb64557d4e23362e6e89692e50512cadaf1184",
+        "sha": "8da0eee578a2ad9c14efd0de7d5319490733660a",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -202,7 +202,7 @@
     },
     "QAuxiliary": {
         "repo": "cinit/QAuxiliary",
-        "sha": "e47b2fd6e0a74ba9787de55f9a272ce5e9c7b41f",
+        "sha": "a8a661eb9e5b55e779e5939d2e05800311caa1e1",
         "version": "v1.6.1",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "b51717edc89bfc2ad3f3508373232d276e29b91e",
+        "sha": "012985ecf998e83083326b0f88d21042b331a30f",
         "version": "1.13.2",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "152f695c76189fa80d24a3fb3900b4bb8f3097c8",
+        "sha": "90c4acceb15c637bd5f77481d7dd643f2418c255",
         "version": "THUNDERBIRD_27_0b2",
         "pre_release": "true"
     },
