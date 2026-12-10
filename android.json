@@ -99,8 +99,8 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "6f2f2d6039fe6e22846b14939c0463c8c1890505",
-        "version": "4.3.0-rc05",
+        "sha": "6275eaf1289bbb1a81d802aff1635e2673d73348",
+        "version": "4.3.0-rc06",
         "pre_release": "true"
     },
     "InstaEclipse": {
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "a212cd92b74174f87c720ff849461a90943b382f",
+        "sha": "131262987f1a4b4419d73520cd9fdd936e8b7da9",
         "version": "v31.1",
         "pre_release": "true"
     },
