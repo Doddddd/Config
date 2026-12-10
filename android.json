@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "acd388c36a486d8b791044b2fe3202c1e00f652f",
+        "sha": "d2240c733e84ca2d391cfca3dc732606790c2a46",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -244,7 +244,7 @@
     },
     "Termux": {
         "repo": "termux/termux-app",
-        "sha": "5b507a89cf4b9270912e951cc4014f4856378c09",
+        "sha": "5dbc6ec29fd927ebdf82f54e1d75b05682703369",
         "version": "v0.119.0-beta.3",
         "pre_release": "true"
     },
