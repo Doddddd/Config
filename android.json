@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "f138c04eadfd7a87993c26cd6d54858713880aca",
+        "sha": "d083402524a168b0afb1c47943201569fcdc50c8",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "c66aa229944b015a28a0a8b92579be8c36178fe1",
+        "sha": "9a88e85a291efb3af704d2c4b4c01faf1ee085c8",
         "version": "1.13.2",
         "pre_release": "false"
     },
