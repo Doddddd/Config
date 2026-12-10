@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "5bc9006ba4aea2b4ebc9e25899755bc51153fdc0",
+        "sha": "3271c71e20f175f653480e325dee9c29ecf1da9a",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "0ea2a8a7f971fa198f2cc0d36213de57dedb4430",
+        "sha": "f7f294511bd6ffaf67cd9bd4dec5f643888c8346",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "9160b9a4fa67ed5ae6629c734612272c50222621",
+        "sha": "9368fc26317eacf8701fb2fbd30328957cfaf90c",
         "version": "THUNDERBIRD_27_0b2",
         "pre_release": "true"
     },
