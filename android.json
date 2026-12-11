@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "825a389b6880bfdd483ab80e2d5949d0456162e0",
+        "sha": "419f6772d3a9f6c592f7135ebb19e477b6ff904b",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "786a041f90ce573852666b00bf826a779a0e6e45",
+        "sha": "814add06a637b64f34e88b7a81ea43858cda4c07",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -244,7 +244,7 @@
     },
     "Termux": {
         "repo": "termux/termux-app",
-        "sha": "5dbc6ec29fd927ebdf82f54e1d75b05682703369",
+        "sha": "29e2f153cbc2434c7a448b16125cd800889ccf15",
         "version": "v0.119.0-beta.3",
         "pre_release": "true"
     },
