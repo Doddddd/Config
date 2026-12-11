@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "76c90e8c441ab0c02e3f4fa7364d5fb740229464",
+        "sha": "8515b32f721527dc3c8f335be6e5d6484d692f7a",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "aa491cf632c628fa7a05335bc03f2efab4c9ccb1",
+        "sha": "786a041f90ce573852666b00bf826a779a0e6e45",
         "version": "v0.21.3",
         "pre_release": "false"
     },
