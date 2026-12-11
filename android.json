@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "021633ed10a26f4070a7c227f65b623afa97837c",
+        "sha": "9ff8d5aa45ab459dedbdca3bb3b4174ec63d3bca",
         "version": "v31.1",
         "pre_release": "true"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "9fc399e579898a0e02cf6c5115e8156d8567b3bf",
+        "sha": "3dbbdabd7792637ede1f992ad30731fb0ca12f99",
         "version": "THUNDERBIRD_27_0b2",
         "pre_release": "true"
     },
