@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "d2240c733e84ca2d391cfca3dc732606790c2a46",
+        "sha": "8e15391a261984679b9edc56aaaa63b2fe9211d0",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -87,7 +87,7 @@
     },
     "Hail": {
         "repo": "aistra0528/Hail",
-        "sha": "8a3b653cb37009c7348c593392b06e8fd4a322b5",
+        "sha": "24e30617c1aa12285a131a239b7b764e81c85ea9",
         "version": "v1.11.0",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "6275eaf1289bbb1a81d802aff1635e2673d73348",
+        "sha": "20d943dec8ce0831eef7a23bfa522124690f4f48",
         "version": "4.3.0-rc06",
         "pre_release": "true"
     },
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "d83cdacdd203b3aaf4d0930ffa689b1ca53ceb3f",
+        "sha": "dc37f2cf45a8aa32c90599b054981b4c3ef1d94c",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "131262987f1a4b4419d73520cd9fdd936e8b7da9",
+        "sha": "021633ed10a26f4070a7c227f65b623afa97837c",
         "version": "v31.1",
         "pre_release": "true"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "f7f294511bd6ffaf67cd9bd4dec5f643888c8346",
+        "sha": "aa491cf632c628fa7a05335bc03f2efab4c9ccb1",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "9368fc26317eacf8701fb2fbd30328957cfaf90c",
+        "sha": "9fc399e579898a0e02cf6c5115e8156d8567b3bf",
         "version": "THUNDERBIRD_27_0b2",
         "pre_release": "true"
     },
