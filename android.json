@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "8e15391a261984679b9edc56aaaa63b2fe9211d0",
+        "sha": "61d79bcbbb8049e25f381094782e94f35887d097",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -68,7 +68,7 @@
     },
     "DataBackup": {
         "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "175c4d596e4e66e1f56fbdf0d4371d9fd98b886a",
+        "sha": "0b7ab7772f4f2c63d974250f11d07c4b42ac6aba",
         "version": "2.0.12",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "20d943dec8ce0831eef7a23bfa522124690f4f48",
+        "sha": "c53f1a7f4123cfce4c6d197de8bbba967d91d3b9",
         "version": "4.3.0-rc06",
         "pre_release": "true"
     },
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "9ff8d5aa45ab459dedbdca3bb3b4174ec63d3bca",
+        "sha": "46874ba8f7ba3526f670af3cd73638aa3839c283",
         "version": "v31.1",
         "pre_release": "true"
     },
@@ -159,7 +159,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "814add06a637b64f34e88b7a81ea43858cda4c07",
+        "sha": "2cf5477dd03632af1ba30b5a1a5da0dfaedb8637",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "9a88e85a291efb3af704d2c4b4c01faf1ee085c8",
+        "sha": "6bbcebfd09181b04f6d9f48cc37db74df155bd66",
         "version": "1.13.2",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "3dbbdabd7792637ede1f992ad30731fb0ca12f99",
+        "sha": "d34ab0e87ed6fc1b64f581f40a308e9657e02706",
         "version": "THUNDERBIRD_27_0b2",
         "pre_release": "true"
     },
