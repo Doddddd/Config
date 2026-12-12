@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "4b1854353f53ee4ce8b072cd3b51fbf3d5bb5581",
+        "sha": "5577298b0ddcdef9b8bcaa60c0c1c4a2fe17b0ba",
         "version": "v3.0.7029",
         "pre_release": "true"
     },
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "7f0571afb6d7b37b5a91549518c7fc2baf979a6a",
+        "sha": "980b480f2de7a8d8b96863832fddf9c895745f46",
         "version": "0.9.114",
         "pre_release": "false"
     },
