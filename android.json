@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "c53f1a7f4123cfce4c6d197de8bbba967d91d3b9",
+        "sha": "7d680d56c3a7835df11a185ba5c9b8dcb2e2ba74",
         "version": "4.3.0-rc06",
         "pre_release": "true"
     },
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "46874ba8f7ba3526f670af3cd73638aa3839c283",
+        "sha": "14b01f9ee6d057f9b7b91255c4787572e16405ca",
         "version": "v31.1",
         "pre_release": "true"
     },
