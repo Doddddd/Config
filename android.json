@@ -117,8 +117,8 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "fdd2012b811825045f757d6dc502707558f140f7",
-        "version": "v3.3.1",
+        "sha": "ce95174bf06a72f0faf19788e527647be67d0be4",
+        "version": "v3.3.2",
         "pre_release": "false"
     },
     "LibChecker": {
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "14b01f9ee6d057f9b7b91255c4787572e16405ca",
+        "sha": "5ac1a11142c4211d371b08edf2a60d67650d0adc",
         "version": "v31.1",
         "pre_release": "true"
     },
