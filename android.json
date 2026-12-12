@@ -56,8 +56,8 @@
     },
     "ClashMeta": {
         "repo": "MetaCubeX/ClashMetaForAndroid",
-        "sha": "6e635124cc72f8c102b7e76d849c384deba28b3f",
-        "version": "v2.11.37",
+        "sha": "7d82b6ca8f35d16db7b19dcf5d6aded4e5f89088",
+        "version": "v2.11.38",
         "pre_release": "disable"
     },
     "CorePatch": {
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "cb66e1227055793b7f330141c3ea2e749b148421",
+        "sha": "fdd2012b811825045f757d6dc502707558f140f7",
         "version": "v3.3.1",
         "pre_release": "false"
     },
@@ -154,7 +154,7 @@
     "Mihomo": {
         "repo": "MetaCubeX/mihomo",
         "sha": "disable",
-        "version": "v1.19.34",
+        "version": "v1.19.35",
         "pre_release": "disable"
     },
     "Mihon": {
@@ -226,7 +226,7 @@
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "c1eedbd6fed9f9dd07a144b74c075fd5fb622c8a",
+        "sha": "9f5a8e8434b3ecdf99b248d7de67f6b66da47d22",
         "version": "1.106.4-t88274021a-g546ee14c9",
         "pre_release": "false"
     },
