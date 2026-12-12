@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "61d79bcbbb8049e25f381094782e94f35887d097",
+        "sha": "c198b044d39e80caa42221e04be45b190f54057c",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "ce95174bf06a72f0faf19788e527647be67d0be4",
+        "sha": "bc3c423f98791c7c8e0932a9a7f2dd084351fd4d",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -257,7 +257,7 @@
     "TiebaLite": {
         "repo": "0ranko0P/TiebaLite",
         "branch": "4.0-dev",
-        "sha": "8a320edf3d9a7c7729ed595dcc05aa2738fc8b2a",
+        "sha": "3829354a75f5bbe71e33d19c955ffa8d381d89ba",
         "version": "v4.0.0-beta.6",
         "pre_release": "true"
     },
