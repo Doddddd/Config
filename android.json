@@ -8,7 +8,7 @@
     "Aegis-Icons": {
         "repo": "michaelschattgen/aegis-simple-icons-outlined",
         "sha": "disable",
-        "version": "v151",
+        "version": "v152",
         "pre_release": "false"
     },
     "Animeko": {
@@ -87,7 +87,7 @@
     },
     "Hail": {
         "repo": "aistra0528/Hail",
-        "sha": "24e30617c1aa12285a131a239b7b764e81c85ea9",
+        "sha": "6aee8df8abfa3c7a7214d4f6a90fbf5528a3b07c",
         "version": "v1.11.0",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "fb81934d303252419ec69f2e7a7ecd16b8e10906",
+        "sha": "fb32ea04705f88644222bdb7a9c5cdc0d1fbf82e",
         "version": "4.3.0-rc06",
         "pre_release": "true"
     },
@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "8515b32f721527dc3c8f335be6e5d6484d692f7a",
+        "sha": "653ff839a3fd347360fa04dbbdcdfff7b140d058",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -190,7 +190,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "217fb54f51f6764176319bbdedab2a7522d75401",
+        "sha": "cc14046fe1af6a1722e3929fa44e835d1a82ef5e",
         "version": "2.2.1",
         "pre_release": "false"
     },
