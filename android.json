@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "0bd0e2882c0a715af7c56afe27234a1db8cb6789",
+        "sha": "64b69190d1afabf23262391cb55149ce078904ff",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -196,7 +196,7 @@
     },
     "PixEz": {
         "repo": "Notsfsssf/pixez-flutter",
-        "sha": "d18ee0bdd74c0c7038ab71bc9cbf7dcc3f416e7a",
+        "sha": "f3669447729312bcaae455f794aceaf56bb3ddf8",
         "version": "0.9.114",
         "pre_release": "false"
     },
