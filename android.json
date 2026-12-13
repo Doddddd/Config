@@ -13,7 +13,7 @@
     },
     "Animeko": {
         "repo": "open-ani/animeko",
-        "sha": "6e12644f142bd3c5dd134b41cc74d48702727275",
+        "sha": "240f7aeb38bfa08f9169212837f10fe464dc1149",
         "version": "v6.4.1",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "629aa85c5b16ae4d4348a4eb05409ca49a890c98",
+        "sha": "fb81934d303252419ec69f2e7a7ecd16b8e10906",
         "version": "4.3.0-rc06",
         "pre_release": "true"
     },
