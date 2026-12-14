@@ -26,7 +26,7 @@
     },
     "Auxio": {
         "repo": "OxygenCobalt/Auxio",
-        "sha": "a4ce8f4d925cac92655e4bf18f0c6ac5fedc4c59",
+        "sha": "f7c4516f963d0f2d5667d06265e2d9b71e53e64a",
         "version": "v4.1.5",
         "pre_release": "false"
     },
@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "256683c747444ded055c8d90841902664f733104",
+        "sha": "7fac009f96677b9e91588f7fbfad583ccbce3f21",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -190,7 +190,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "cc14046fe1af6a1722e3929fa44e835d1a82ef5e",
+        "sha": "d1fdfa18618360f85386334789d20c58a169647a",
         "version": "2.2.1",
         "pre_release": "false"
     },
