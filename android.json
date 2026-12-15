@@ -26,7 +26,7 @@
     },
     "Auxio": {
         "repo": "OxygenCobalt/Auxio",
-        "sha": "f7c4516f963d0f2d5667d06265e2d9b71e53e64a",
+        "sha": "5f23379437f4c0cc2af3585b78307d2f8aff287b",
         "version": "v4.1.5",
         "pre_release": "false"
     },
@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "84b5f403a97386d24efbf640091f93256cb0a7cf",
+        "sha": "cd5df5c89da7bfeb4e14e9911b3658e001990116",
         "version": "v3.0.7029",
         "pre_release": "true"
     },
@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "7fac009f96677b9e91588f7fbfad583ccbce3f21",
+        "sha": "e818df1007e63084033fe7a3b85dedbd5b0cdace",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "5ac1a11142c4211d371b08edf2a60d67650d0adc",
+        "sha": "8f7824afb4479488fe680ed8b97aa005ebe50cf6",
         "version": "v31.1",
         "pre_release": "true"
     },
@@ -190,7 +190,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "d1fdfa18618360f85386334789d20c58a169647a",
+        "sha": "7929ad2322678278d5e88df0736b3871af00a8aa",
         "version": "2.2.1",
         "pre_release": "false"
     },
