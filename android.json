@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "6e82175ed785634eeffd9438a4e8ca4bd6592f97",
+        "sha": "84b5f403a97386d24efbf640091f93256cb0a7cf",
         "version": "v3.0.7029",
         "pre_release": "true"
     },
