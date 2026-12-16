@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "fa8a342123880f9f13b86572a685a1531b46f288",
+        "sha": "daef81b60394fb19e2d949db687fb446617575f4",
         "version": "4.3.0-rc07",
         "pre_release": "true"
     },
