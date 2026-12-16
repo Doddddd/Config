@@ -190,7 +190,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "7929ad2322678278d5e88df0736b3871af00a8aa",
+        "sha": "b361d3e80baaa4471d06229574159303a4929a19",
         "version": "2.2.1",
         "pre_release": "false"
     },
@@ -220,7 +220,7 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "23cdd4381d120e50fdbdfb7726b2de11cf0e0ddd",
+        "sha": "17fc66c7b8ce9b4ffd5c4c76b46d3f2d3fa2c407",
         "version": "1.13.2",
         "pre_release": "false"
     },
