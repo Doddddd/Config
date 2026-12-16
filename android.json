@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "d8d44508fb2176c1e4c8aa457946b12ac484dff6",
+        "sha": "fa8a342123880f9f13b86572a685a1531b46f288",
         "version": "4.3.0-rc07",
         "pre_release": "true"
     },
@@ -117,7 +117,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "861089b5a268567ea4fe5a611d2e258361e8d84e",
+        "sha": "6f02d30148555d8bed2ac4a2da8e8063013bfa59",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -220,13 +220,13 @@
     },
     "TachiyomiSY": {
         "repo": "jobobby04/TachiyomiSY",
-        "sha": "a20b9e833b63896f7e471268f8f6717fa7707e08",
+        "sha": "23cdd4381d120e50fdbdfb7726b2de11cf0e0ddd",
         "version": "1.13.2",
         "pre_release": "false"
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "dd04bf3f17b76e57ec0f4007377ae7763ef4d945",
+        "sha": "f942f70249cf41b7ac0f3bd29f1fbb65816ef1d1",
         "version": "1.106.5-t051131ddb-ga2299de8f",
         "pre_release": "false"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "c456880c3470768531603958badc5c63895897f3",
+        "sha": "33f4519948550356cc0dae00cfedcf3f182f59e7",
         "version": "THUNDERBIRD_26_1",
         "pre_release": "false"
     },
