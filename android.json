@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "26abb7d6332f39df79da1f96195d73e2fe90bb08",
+        "sha": "7ecdaa986a43ef4e6105a86ea56be19cccf32091",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
