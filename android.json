@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "085dde70a06e8a39b3953533ae545a711a31d290",
+        "sha": "ba471b1bff6ad5d18d3ee84957f71d306c9306e2",
         "version": "v3.0.7029",
         "pre_release": "true"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "35138749e92a1166c24c23f46adea75c4499a66e",
+        "sha": "568a1105a08b258d6bfa1c66bce3ca4f51176977",
         "version": "4.3.0-rc07",
         "pre_release": "true"
     },
@@ -123,7 +123,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "e818df1007e63084033fe7a3b85dedbd5b0cdace",
+        "sha": "26abb7d6332f39df79da1f96195d73e2fe90bb08",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
