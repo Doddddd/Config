@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "bc8210dc4d87f6bed781ce0f309b9609ac62b5b2",
+        "sha": "35138749e92a1166c24c23f46adea75c4499a66e",
         "version": "4.3.0-rc07",
         "pre_release": "true"
     },
@@ -250,7 +250,7 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "ecdbd3dc5676150ebcf41993a6f92a34b0fbe45b",
+        "sha": "e22ff4c6b75759ea959b4cfa05e2fc32187bc92c",
         "version": "THUNDERBIRD_26_1",
         "pre_release": "false"
     },
