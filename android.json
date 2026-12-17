@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "cd5df5c89da7bfeb4e14e9911b3658e001990116",
+        "sha": "085dde70a06e8a39b3953533ae545a711a31d290",
         "version": "v3.0.7029",
         "pre_release": "true"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "8f12699f97dd4d2e1bc319b69e96e651c9acacde",
+        "sha": "bc8210dc4d87f6bed781ce0f309b9609ac62b5b2",
         "version": "4.3.0-rc07",
         "pre_release": "true"
     },
@@ -257,7 +257,7 @@
     "TiebaLite": {
         "repo": "0ranko0P/TiebaLite",
         "branch": "4.0-dev",
-        "sha": "089f443996d7792dcaa536489ff386aa93460f72",
+        "sha": "bc124a02d5f2d7c90c73833efb2bc44e86f8038c",
         "version": "v4.0.0-beta.6",
         "pre_release": "true"
     },
