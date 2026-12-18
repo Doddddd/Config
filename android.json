@@ -11,12 +11,6 @@
         "version": "v152",
         "pre_release": "false"
     },
-    "Animeko": {
-        "repo": "open-ani/animeko",
-        "sha": "240f7aeb38bfa08f9169212837f10fe464dc1149",
-        "version": "v6.4.1",
-        "pre_release": "false"
-    },
     "AuroraStore": {
         "repo": "AuroraOSS/AuroraStore",
         "sha": "f1bb85ff9dcbcc5cae07779d4e13f77b6b7f245b",
@@ -34,12 +28,6 @@
         "repo": "chenxiaolong/BCR",
         "sha": "8c80dc618ff7bd745fe7154333e2a8cce3b56525",
         "version": "v3.12",
-        "pre_release": "false"
-    },
-    "BiliRoaming": {
-        "repo": "yujincheng08/BiliRoaming",
-        "sha": "5653b061cd2a2d3a8c60e480f978d8152f97c505",
-        "version": "v1.7.0",
         "pre_release": "false"
     },
     "Blocker": {
@@ -64,25 +52,6 @@
         "repo": "LSPosed/CorePatch",
         "sha": "1c5d820185331bef5996b4c9b2c889856273e452",
         "version": "N-1.1",
-        "pre_release": "false"
-    },
-    "DataBackup": {
-        "repo": "XayahSuSuSu/Android-DataBackup",
-        "sha": "fd46b37f9980715d7056f66e9d98e8a632515f24",
-        "version": "2.0.12",
-        "pre_release": "false"
-    },
-    "EverTranslator": {
-        "repo": "firemaples/EverTranslator",
-        "branch": "refactor/v4.0.0",
-        "sha": "b2514d0fa477860d69206a531379cb2cac611cf7",
-        "version": "v4.0.10",
-        "pre_release": "false"
-    },
-    "Fcitx5": {
-        "repo": "fcitx5-android/fcitx5-android",
-        "sha": "d9b7dc828954723bc448576522c7ba67ae2ebde4",
-        "version": "0.1.3",
         "pre_release": "false"
     },
     "Hail": {
@@ -131,12 +100,6 @@
         "repo": "F0x1d/LogFox",
         "sha": "8d0cf730bc0a875f23477dc9015294bb6e024eb9",
         "version": "v2.1.10-79",
-        "pre_release": "false"
-    },
-    "LSPosed": {
-        "repo": "re-zero001/LSPosed-Irena",
-        "sha": "cd1a1d96ab5e4bd33597888ade59eed06bf1872a",
-        "version": "2.0.0",
         "pre_release": "false"
     },
     "Magisk": {
@@ -204,12 +167,6 @@
         "repo": "cinit/QAuxiliary",
         "sha": "a8a661eb9e5b55e779e5939d2e05800311caa1e1",
         "version": "v1.6.1",
-        "pre_release": "false"
-    },
-    "ReadYou": {
-        "repo": "ReadYouApp/ReadYou",
-        "sha": "d2b979ccad9a3e54b9499929a9dc2824578b0fd9",
-        "version": "0.16.2",
         "pre_release": "false"
     },
     "Sui": {
