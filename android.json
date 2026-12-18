@@ -44,7 +44,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "ba471b1bff6ad5d18d3ee84957f71d306c9306e2",
+        "sha": "cb48a4925cbfcc32e47eddf513ec6bfc37fed987",
         "version": "v3.0.7029",
         "pre_release": "true"
     },
@@ -87,7 +87,7 @@
     },
     "Hail": {
         "repo": "aistra0528/Hail",
-        "sha": "6aee8df8abfa3c7a7214d4f6a90fbf5528a3b07c",
+        "sha": "f53e7bb255c2f51fbd8e5e46591907d89453c5db",
         "version": "v1.11.0",
         "pre_release": "false"
     },
@@ -99,7 +99,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "568a1105a08b258d6bfa1c66bce3ca4f51176977",
+        "sha": "61dcd326349b3b420bf9acb3c7dfc625b4a04fd0",
         "version": "4.3.0-rc07",
         "pre_release": "true"
     },
@@ -141,7 +141,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "8f7824afb4479488fe680ed8b97aa005ebe50cf6",
+        "sha": "abfc69364d5b8b9ea39c4cd2f0b3e13c534bc3d6",
         "version": "v31.1",
         "pre_release": "true"
     },
@@ -165,7 +165,7 @@
     },
     "Monogram": {
         "repo": "monogram-android/monogram",
-        "sha": "22ad3d5a57eb6193867e97c7531f60eedeef0147",
+        "sha": "7cd207ad8d41cd977ea86971c07120b0b6b316b7",
         "version": "0.5.0",
         "pre_release": "true"
     },
@@ -226,8 +226,8 @@
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "f942f70249cf41b7ac0f3bd29f1fbb65816ef1d1",
-        "version": "1.106.5-t051131ddb-ga2299de8f",
+        "sha": "48022456f128d55e7b7cd4a06c081913bb58c9b1",
+        "version": "1.106.7-t6e0a772fa-gcadacfb78",
         "pre_release": "false"
     },
     "Telegram": {
@@ -250,15 +250,15 @@
     },
     "Thunderbird": {
         "repo": "thunderbird/thunderbird-android",
-        "sha": "e22ff4c6b75759ea959b4cfa05e2fc32187bc92c",
+        "sha": "ac6fee2ad83642008491e2db964b3e482baae805",
         "version": "THUNDERBIRD_26_1",
         "pre_release": "false"
     },
     "TiebaLite": {
         "repo": "0ranko0P/TiebaLite",
         "branch": "4.0-dev",
-        "sha": "bc124a02d5f2d7c90c73833efb2bc44e86f8038c",
-        "version": "v4.0.0-beta.6",
+        "sha": "aa335b8d4a8e1844fabf44b2a4b365f108d3c949",
+        "version": "v4.0.0-beta.7",
         "pre_release": "true"
     },
     "TMoe": {
