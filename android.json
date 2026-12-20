@@ -128,7 +128,7 @@
     },
     "Monogram": {
         "repo": "monogram-android/monogram",
-        "sha": "d296be91ff568a499f8f27de4232d7d5abad25c9",
+        "sha": "eaddca3e0dfcd3809da5fcce318f9bf5d0625d29",
         "version": "0.5.0",
         "pre_release": "true"
     },
