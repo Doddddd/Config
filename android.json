@@ -32,8 +32,8 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "dd0501a1f2061e128e2f8f2881fd7f78ea74799d",
-        "version": "v3.0.7093",
+        "sha": "59a6f9bb930c74975da4c38ba4cf37c9047ed79e",
+        "version": "v3.0.7105",
         "pre_release": "true"
     },
     "Box": {
@@ -56,7 +56,7 @@
     },
     "Hail": {
         "repo": "aistra0528/Hail",
-        "sha": "f53e7bb255c2f51fbd8e5e46591907d89453c5db",
+        "sha": "6bcf26d752c2dc46bd993d7f9aaa64b860965011",
         "version": "v1.11.0",
         "pre_release": "false"
     },
@@ -128,7 +128,7 @@
     },
     "Monogram": {
         "repo": "monogram-android/monogram",
-        "sha": "7cd207ad8d41cd977ea86971c07120b0b6b316b7",
+        "sha": "d296be91ff568a499f8f27de4232d7d5abad25c9",
         "version": "0.5.0",
         "pre_release": "true"
     },
@@ -201,7 +201,7 @@
     },
     "Termux": {
         "repo": "termux/termux-app",
-        "sha": "e2b18af452cd4a67e349e85a2de74b226613717b",
+        "sha": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
         "version": "v0.119.0-beta.3",
         "pre_release": "true"
     },
