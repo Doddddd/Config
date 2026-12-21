@@ -32,8 +32,8 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "59a6f9bb930c74975da4c38ba4cf37c9047ed79e",
-        "version": "v3.0.7105",
+        "sha": "b1564bde118eb67afc58a67e35c02cc4a3ed7367",
+        "version": "v3.0.7108",
         "pre_release": "true"
     },
     "Box": {
@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "87ba121303440236355cbe2657224bdbec8bfced",
+        "sha": "c8ba215c69b4f36353b9f5a384429e344aa0c87d",
         "version": "4.3.0-rc08",
         "pre_release": "true"
     },
