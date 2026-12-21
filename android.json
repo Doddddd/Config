@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "c8ba215c69b4f36353b9f5a384429e344aa0c87d",
+        "sha": "4942d2edcaa0f101051bb98884edc09be939127e",
         "version": "4.3.0-rc08",
         "pre_release": "true"
     },
@@ -128,7 +128,7 @@
     },
     "Monogram": {
         "repo": "monogram-android/monogram",
-        "sha": "eaddca3e0dfcd3809da5fcce318f9bf5d0625d29",
+        "sha": "58f589581b43f00dc918025a9a5554fe92eb679e",
         "version": "0.5.0",
         "pre_release": "true"
     },
