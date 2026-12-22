@@ -32,7 +32,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "b1564bde118eb67afc58a67e35c02cc4a3ed7367",
+        "sha": "503d4cd8a60df0ef7f6644ad69b157dfe98f9126",
         "version": "v3.0.7108",
         "pre_release": "true"
     },
@@ -68,8 +68,8 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "ff48425dcbebc066fe44d675b81f435e01474a7a",
-        "version": "4.3.0-rc08",
+        "sha": "b0bca90113d0bcc92a31a64f3607ab1bced0c9f2",
+        "version": "4.3.0-rc09",
         "pre_release": "true"
     },
     "InstaEclipse": {
@@ -220,7 +220,7 @@
     },
     "TMoe": {
         "repo": "cinit/TMoe",
-        "sha": "25043bcd95f0d58694c046d691c921915e763aac",
+        "sha": "513d32652963c48b920586b306f6147fadf185f2",
         "version": "",
         "pre_release": ""
     },
