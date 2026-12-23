@@ -56,7 +56,7 @@
     },
     "Hail": {
         "repo": "aistra0528/Hail",
-        "sha": "6bcf26d752c2dc46bd993d7f9aaa64b860965011",
+        "sha": "88b4d62300ea671d78701e93e6900ab9ef65a168",
         "version": "v1.11.0",
         "pre_release": "false"
     },
@@ -128,8 +128,8 @@
     },
     "Monogram": {
         "repo": "monogram-android/monogram",
-        "sha": "58f589581b43f00dc918025a9a5554fe92eb679e",
-        "version": "0.5.0",
+        "sha": "d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4",
+        "version": "0.6.0",
         "pre_release": "true"
     },
     "NewPipe": {
