@@ -72,12 +72,6 @@
         "version": "4.3.0-rc09",
         "pre_release": "true"
     },
-    "InstaEclipse": {
-        "repo": "ReSo7200/InstaEclipse",
-        "sha": "2dd39da4521b1767c77d95f968c59d05bf7c102e",
-        "version": "v0.8.3",
-        "pre_release": "false"
-    },
     "InxLocker": {
         "repo": "Chimioo/InxLocker",
         "sha": "ae279bda295b9dae582df8cc76958ac534f6c652",
