@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "b0bca90113d0bcc92a31a64f3607ab1bced0c9f2",
+        "sha": "a450aaa82dd0d670690b6a912e52f9a8fd169a29",
         "version": "4.3.0-rc09",
         "pre_release": "true"
     },
@@ -122,7 +122,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "e432937015fd6a8ba91f9cfec4e1692e6a265c3c",
+        "sha": "f0c8ccac1594433af68add8fd8ee0d02d2b1291e",
         "version": "v0.21.3",
         "pre_release": "false"
     },
