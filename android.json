@@ -32,7 +32,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "782be2dd8c39de1828417f415455389cfc30cc13",
+        "sha": "0c540a4e541700511cb2a5bf8016407c78c670be",
         "version": "v3.0.7108",
         "pre_release": "true"
     },
@@ -147,7 +147,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "72422c23d816e7d0b227f43f8917b04a1e2c2dd2",
+        "sha": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
         "version": "2.2.1",
         "pre_release": "false"
     },
