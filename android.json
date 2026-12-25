@@ -86,7 +86,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "9204fe8d845c5385af31d00e341870b1aab6f43f",
+        "sha": "7a1bba142c54d91919baf225edc80ef3afc85d21",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -141,7 +141,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "6916e47127194114d25599b83d8d5a004c6209c1",
+        "sha": "26b27fcbf8aaf44b3b53a837dc6486f7f8b70583",
         "version": "2.2.1",
         "pre_release": "false"
     },
