@@ -69,7 +69,7 @@
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
         "sha": "b3fb40c0d60d4073b47a12b648c86e9700ebe4ed",
-        "version": "4.3.0",
+        "version": "4.3.1",
         "pre_release": "false"
     },
     "InxLocker": {
@@ -141,7 +141,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "d4417ea6e2abcae562282d33e23f6a5f6ec2f99d",
+        "sha": "6916e47127194114d25599b83d8d5a004c6209c1",
         "version": "2.2.1",
         "pre_release": "false"
     },
