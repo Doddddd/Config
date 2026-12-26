@@ -98,7 +98,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "abfc69364d5b8b9ea39c4cd2f0b3e13c534bc3d6",
+        "sha": "1f52ceedec00868826ff99f173a2749e4f5b4b05",
         "version": "v31.1",
         "pre_release": "true"
     },
