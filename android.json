@@ -32,7 +32,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "0c540a4e541700511cb2a5bf8016407c78c670be",
+        "sha": "974fb07e2f70261093e88dfef22925a06401cbe8",
         "version": "v3.0.7108",
         "pre_release": "true"
     },
@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "ee86fcb127e36e105fbdfb6aec48167c115945d2",
+        "sha": "acadfe8020dd46fa656e759ba9ec73b12d2a5cd6",
         "version": "4.4.0-alpha01",
         "pre_release": "true"
     },
@@ -80,7 +80,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "a142d89611cdc1accbb633da050fee30673f4a2b",
+        "sha": "28e7f5edcb1cf5b8384b6b6fcb6f8ab9792591ca",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -98,7 +98,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "1f52ceedec00868826ff99f173a2749e4f5b4b05",
+        "sha": "51ec9ecc21f5e7f91acf0ae48b193061a35f9d6b",
         "version": "v31.1",
         "pre_release": "true"
     },
@@ -141,8 +141,8 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "53384f9598ddfb42719bd3ff747a33565711aa21",
-        "version": "2.2.1",
+        "sha": "531510cc81f678e9b9344e2b81d0346d12b6a8fa",
+        "version": "2.2.2-pre",
         "pre_release": "false"
     },
     "PixEz": {
