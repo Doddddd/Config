@@ -32,7 +32,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "974fb07e2f70261093e88dfef22925a06401cbe8",
+        "sha": "b808a8cbb9e9a0dc64145e8a39426e7e2d409333",
         "version": "v3.0.7108",
         "pre_release": "true"
     },
