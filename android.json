@@ -86,7 +86,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "7a1bba142c54d91919baf225edc80ef3afc85d21",
+        "sha": "0b15284c23968e0fb22df0fed371f458b5d5558f",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -105,8 +105,8 @@
     "Maple-Font": {
         "repo": "subframe7536/maple-font",
         "sha": "disable",
-        "version": "v8.0-beta.4",
-        "pre_release": "true"
+        "version": "build-font-wheel",
+        "pre_release": "false"
     },
     "Mihomo": {
         "repo": "MetaCubeX/mihomo",
@@ -141,7 +141,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "531510cc81f678e9b9344e2b81d0346d12b6a8fa",
+        "sha": "3a69534d47a8de9519c533aa2248136d412f5dce",
         "version": "2.2.2-pre",
         "pre_release": "false"
     },
