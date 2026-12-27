@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "acadfe8020dd46fa656e759ba9ec73b12d2a5cd6",
+        "sha": "6e9eefbc18ed1d83398ecd5c60e86e1ed91e8d43",
         "version": "4.4.0-alpha01",
         "pre_release": "true"
     },
@@ -80,7 +80,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "28e7f5edcb1cf5b8384b6b6fcb6f8ab9792591ca",
+        "sha": "3a9ade2f2682cadcf6891c8953a4fc88ba3e5ec8",
         "version": "v3.3.2",
         "pre_release": "false"
     },
