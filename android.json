@@ -32,7 +32,7 @@
     },
     "Blocker": {
         "repo": "lihenggui/blocker",
-        "sha": "b808a8cbb9e9a0dc64145e8a39426e7e2d409333",
+        "sha": "0b8b0a7a49c87a7c25ed434c91c24ed2ec9b3b91",
         "version": "v3.0.7108",
         "pre_release": "true"
     },
@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "6e9eefbc18ed1d83398ecd5c60e86e1ed91e8d43",
+        "sha": "be5e9a87f02edbbe33879bcf3c76c6fcaa69ce3b",
         "version": "4.4.0-alpha01",
         "pre_release": "true"
     },
@@ -80,7 +80,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "11cfc23265e6ba30b03134492932e062aed378ba",
+        "sha": "8c3ea7f805866600f829be9183956bbef6803344",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -98,7 +98,7 @@
     },
     "Magisk": {
         "repo": "topjohnwu/Magisk",
-        "sha": "51ec9ecc21f5e7f91acf0ae48b193061a35f9d6b",
+        "sha": "ae07276d00527804f5eef4d5532e1778a1dd84dc",
         "version": "v31.1",
         "pre_release": "true"
     },
