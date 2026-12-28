@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "f0a2a6871c13caa6dc7d11a0236db9ad3ca3623d",
+        "sha": "dc3b9385e23e2f515853c9661eefe9d8b04b3945",
         "version": "4.4.0-alpha01",
         "pre_release": "true"
     },
@@ -80,7 +80,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "8c3ea7f805866600f829be9183956bbef6803344",
+        "sha": "a3958a6a5f0349feda5ee86e65cc95ad62e55f20",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -141,7 +141,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "20f6f0228e3987da925af98dfc6320b84dbaf02f",
+        "sha": "34bb65ceec175f9eb7e2f1c9b79a5c81698b545a",
         "version": "2.2.2-pre2",
         "pre_release": "false"
     },
@@ -165,7 +165,7 @@
     },
     "Tailscale": {
         "repo": "tailscale/tailscale-android",
-        "sha": "e2465cc6d288e5c556feb44a556804799be7849e",
+        "sha": "a160125fdda6341ee68e7f37eda820282f31a538",
         "version": "1.106.7-t6e0a772fa-gcadacfb78",
         "pre_release": "false"
     },
