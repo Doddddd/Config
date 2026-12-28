@@ -8,7 +8,7 @@
     "Aegis-Icons": {
         "repo": "michaelschattgen/aegis-simple-icons-outlined",
         "sha": "disable",
-        "version": "v152",
+        "version": "v153",
         "pre_release": "false"
     },
     "AuroraStore": {
@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "be5e9a87f02edbbe33879bcf3c76c6fcaa69ce3b",
+        "sha": "f0a2a6871c13caa6dc7d11a0236db9ad3ca3623d",
         "version": "4.4.0-alpha01",
         "pre_release": "true"
     },
