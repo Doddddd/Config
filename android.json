@@ -86,7 +86,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "40d77edf885e6e462a36a7305ba6e77f582f4de9",
+        "sha": "3848d1417a9c57b5b8d7754da6344e2683a8bab4",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -142,7 +142,7 @@
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
         "sha": "948adfe5bddb566b1e4c3edebd8ae926882aa534",
-        "version": "2.2.2-pre2",
+        "version": "2.2.2-pre3",
         "pre_release": "false"
     },
     "PixEz": {
