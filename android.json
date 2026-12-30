@@ -68,7 +68,7 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "00779eb23bced6bc3075fd48f33c82aee2d99b8d",
+        "sha": "d54677f8588670eb7072f636f34340dbc0ef927e",
         "version": "4.4.0-alpha03",
         "pre_release": "true"
     },
@@ -80,7 +80,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "a3958a6a5f0349feda5ee86e65cc95ad62e55f20",
+        "sha": "747fc27a73651f152578496f953ee0efb6787919",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -141,7 +141,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "e494ec5f4efbc1162f70b4d0432a7d5347727ca9",
+        "sha": "1a302c67fd2736f481d11221e48e7f70f73df37b",
         "version": "2.2.2-pre2",
         "pre_release": "false"
     },
