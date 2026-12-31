@@ -68,8 +68,8 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "e292bc527d1767dc375691f6f7201809340c7f17",
-        "version": "4.4.0-alpha04",
+        "sha": "c5f855c89bdbbb61950b9576cec861cf65c1843f",
+        "version": "4.4.0-alpha05",
         "pre_release": "true"
     },
     "InxLocker": {
@@ -141,7 +141,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "214d29025acccbe79986169f4ba13b9012e7ec39",
+        "sha": "b730398380aaa00cd7672fd7fb5f45929a8449bb",
         "version": "2.2.2-pre3",
         "pre_release": "false"
     },
