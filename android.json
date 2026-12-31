@@ -66,12 +66,6 @@
         "version": "v3.8.3",
         "pre_release": "false"
     },
-    "ImageToolbox": {
-        "repo": "T8RIN/ImageToolbox",
-        "sha": "c5f855c89bdbbb61950b9576cec861cf65c1843f",
-        "version": "4.4.0-alpha05",
-        "pre_release": "true"
-    },
     "InxLocker": {
         "repo": "Chimioo/InxLocker",
         "sha": "ae279bda295b9dae582df8cc76958ac534f6c652",
