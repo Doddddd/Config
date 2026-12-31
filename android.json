@@ -68,8 +68,8 @@
     },
     "ImageToolbox": {
         "repo": "T8RIN/ImageToolbox",
-        "sha": "dd183a0f1e7e018423390c5d846fbfa2d1acd910",
-        "version": "4.4.0-alpha03",
+        "sha": "33f7543ed3e998fab755538e1cb91d70e562d700",
+        "version": "4.4.0-alpha04",
         "pre_release": "true"
     },
     "InxLocker": {
@@ -86,7 +86,7 @@
     },
     "LibChecker": {
         "repo": "LibChecker/LibChecker",
-        "sha": "dadd7ef7230d534d4105e8027507742ed32b0c00",
+        "sha": "85b9269f4dffd2db6c9afdbba6d4db55135f5667",
         "version": "2.5.5.1",
         "pre_release": "false"
     },
@@ -105,7 +105,7 @@
     "Maple-Font": {
         "repo": "subframe7536/maple-font",
         "sha": "disable",
-        "version": "build-font-wheel",
+        "version": "v8.0",
         "pre_release": "false"
     },
     "Mihomo": {
@@ -124,7 +124,7 @@
         "repo": "TeamNewPipe/NewPipe",
         "branch": "refactor",
         "sha": "27c280b2b429857bc0232f7db51c40f1318e1d62",
-        "version": "v0.29.3",
+        "version": "v0.29.4",
         "pre_release": "false"
     },
     "OverlayFS": {
