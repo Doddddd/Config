@@ -20,7 +20,7 @@
     },
     "Auxio": {
         "repo": "OxygenCobalt/Auxio",
-        "sha": "996a2a541c252dc3cff454573cfd6526e66f66ec",
+        "sha": "58ebc72dacc6a1065aba2dce7fc9ccbe87442a58",
         "version": "v4.1.5",
         "pre_release": "false"
     },
@@ -44,7 +44,7 @@
     },
     "ClashMeta": {
         "repo": "MetaCubeX/ClashMetaForAndroid",
-        "sha": "1ab81ff2d57b75358ce18c8eaa179afbbf6428fc",
+        "sha": "a587f65590fdf5d36a42b8adc1d40b9eae72eaaa",
         "version": "v2.11.39",
         "pre_release": "disable"
     },
