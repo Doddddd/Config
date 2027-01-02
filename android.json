@@ -74,7 +74,7 @@
     },
     "KernelSU": {
         "repo": "tiann/KernelSU",
-        "sha": "0225fe2780312e9a8187eb289356c78da5551d86",
+        "sha": "c5c380d6d0037110946be1458ee9d5e4589143d2",
         "version": "v3.3.2",
         "pre_release": "false"
     },
@@ -135,7 +135,7 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "b730398380aaa00cd7672fd7fb5f45929a8449bb",
+        "sha": "6ee19023a43584ff1cdc7604a2011883dc83fd72",
         "version": "2.2.2-pre3",
         "pre_release": "false"
     },
