@@ -110,7 +110,7 @@
     },
     "Mihon": {
         "repo": "mihonapp/mihon",
-        "sha": "4573fe0f3c52f5c610de007fb3114858113ee791",
+        "sha": "769177b0ccf90730ec37d313165e28c80d1c1fd7",
         "version": "v0.21.3",
         "pre_release": "false"
     },
@@ -135,8 +135,8 @@
     },
     "PiliPlus": {
         "repo": "bggRGjQaUbCoE/PiliPlus",
-        "sha": "6ae394c0b89777af0af955d59b5978b0dcd5a925",
-        "version": "2.2.2-pre3",
+        "sha": "c7f709048142fc013c8f8207231f8a19a5e828f1",
+        "version": "2.2.2",
         "pre_release": "false"
     },
     "PixEz": {
